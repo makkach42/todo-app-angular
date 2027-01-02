@@ -1,0 +1,10 @@
+<form (submit)="onSubmit($event)" (click)="onCancel()" class="fixed inset-0 z-50 bg-black/50 flex items-center justify-center">
+    <div (click)="$event.stopPropagation()" class="rounded-2xl border-2 p-2  flex-col mx-auto max-w-md flex justify-center items-center">
+        <h1 class="block w-full font-bold mt-2 text-center">New Task</h1>
+        <input type="text" (input)="setInput($event)" class="block w-full border-2 p-2 rounded-2xl mt-2" placeholder="what do you wanna do?">
+        <div class="flex gap-2 mt-2 w-full justify-end">
+            <button type="button" class="border-2 rounded-2xl p-2" (click)="onCancel()">cancel</button>
+            <button type="submit" class="border-2 rounded-2xl p-2">save</button>
+        </div>
+    </div>
+</form>
